@@ -36,7 +36,7 @@ Concluding:
 _A bare minimum installation of Ubuntu 14.04 LTS Server and nginx is pretty resource friendly. Keep in mind that requirements will raise, depending on how many clients are going to request content from your server._
 You do not have to concern RAM or CPU shortages if your building up a somewhat decent platform.
 A Core i3-2xxx (Sandy Bridge) and upwards should do the job, 2 GB of RAM was plenty enough.
-You SHOULD focus on scale your HDDs and network interfaces since in my experiences those components will be the one bottlenecking you first as your LAN grows.
+You SHOULD focus on scale your HDDs and network interfaces since in my experiences those components will be bottlenecking you first as your LAN grows.
 
 
 
