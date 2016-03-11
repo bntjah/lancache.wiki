@@ -52,4 +52,10 @@ Chances messing things up by failing to use consistent IPs in configuring proces
 
 ## Installation Process
 
+1) Get the needed packages, assuming a bare minimal Ubuntu 14.04 this will be:
 
+`sudo apt-get install build-essential libpcre3 libpcre3-dev zlib1g-dev libreadline-dev libncurses5-dev libpcre3-dev git curl`
+
+2) ``````````sudo nano /etc/dhcp/dhclient.conf``````````
+
+2.1) ``````````Add the lines: prepend domain-name-servers 8.8.8.8, 8.8.4.4;``````````
