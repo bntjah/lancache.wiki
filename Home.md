@@ -12,7 +12,7 @@ This Wiki should guide you through the initial setup process, maintaining and tr
 ### Hardware
 _I can not tell you the exact minimum requirements as they really are depending on your need. But I gathered some informations from past events_
 
-**Serving around 250 Clients at [GnB LAN](www.gunsnbits.de)**
+**Example: Serving around 250 Clients at [GnB LAN](www.gunsnbits.de)**
 
 * Lancache VM
   * CPU: 4 Cores, 8 Threads
