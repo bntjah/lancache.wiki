@@ -56,6 +56,10 @@ Chances messing things up by failing to use consistent IPs in configuring proces
 
 `sudo apt-get install build-essential libpcre3 libpcre3-dev zlib1g-dev libreadline-dev libncurses5-dev libpcre3-dev git curl`
 
-2) ``````````sudo nano /etc/dhcp/dhclient.conf``````````
+2) Open the DHCP client configfile: ``````````sudo nano /etc/dhcp/dhclient.conf``````````
 
-2.1) ``````````Add the lines: prepend domain-name-servers 8.8.8.8, 8.8.4.4;``````````
+2.1) Add the lines: ``````````prepend domain-name-servers 8.8.8.8, 8.8.4.4;``````````
+
+3) Clone the lancache git to your server: ``````````git clone -b development http://github.com/bntjah/lancache``````````
+
+4) Download and extract nginx 1.9.9 sourcecode ``````````curl http://nginx.org/download/nginx-1.9.9.tar.gz | tar zx``````````
